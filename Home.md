@@ -59,9 +59,15 @@ Tap/click to shoot/slash on right hand side or on monster
 
 #### Classes/SKS
 * Classes
-  * [list classes needed and some basic information about required implementation]
+  Hero
+  Gun
+  Shoot
+  Enemy
+
 * SKS
-  * [list SKS files you will need to create]
+  Hero
+  Enemy 
+  Gun
 
 [Back to top ^](#)
 
@@ -72,21 +78,20 @@ Tap/click to shoot/slash on right hand side or on monster
 
 #### Week 1
 _planing your game_
-* [goals for the week]
+Making sure mechanics of game work.
 
 #### Week 2
 _finishing a playable build_
-* [goals for the week, should be finishing a playable game]
+Implementing more detail to core mechanics and other extra factors.
 
 #### Week 3
-* [goals for the week]
+Work on different ways of ramping the difficulty without cheating experience of player.
 
 #### Week 4
-* [goals for the week, should be finishing all core gameplay]
-
+Difficulty should finish ramping up
 #### Week 5
 _starting the polish_
-* [goals for the week]
+* Implementing the design factor.
 
 #### Week 6
 _submitting to the App Store_
